@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10233f" />
+    <meta name="description" content="Болмыс, онтология және метафизика бойынша интерактивті философия тест платформасы." />
+    <title>Болмыс — Философия Quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" data-page="home" aria-label="Басты бет">
+          <span class="brand-mark">Б</span>
+          <span>Болмыс <span class="brand-light">/ quiz</span></span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Мәзірді ашу">☰</button>
+        <nav class="main-nav" id="mainNav">
+          <button data-page="home" class="nav-link active">Басты бет</button>
+          <button data-page="levels" class="nav-link">Деңгейлер</button>
+          <button data-page="review" class="nav-link">Қайталау</button>
+          <button data-page="mistakes" class="nav-link">Қателер <span id="mistakeNavCount" class="nav-count">0</span></button>
+          <button data-page="achievements" class="nav-link">Жетістіктер</button>
+        </nav>
+        <div class="header-progress"><span class="status-dot"></span><span>Прогресс сақталады</span></div>
+      </header>
+      <main id="app" class="main-content" tabindex="-1"></main>
+      <footer class="footer"><span>Практикалық сабақ 4 · Болмыс және онтология</span><span>Біліміңді тереңдет, дүниені жаңаша таны</span></footer>
+    </div>
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
